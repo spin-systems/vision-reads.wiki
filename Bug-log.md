@@ -5,7 +5,7 @@
 
 ## Resolutions
 
-See: [[spin-systems/vision-reads : : bug resolution]]
+See: [[bug resolution]]
 
 ## Log
 
