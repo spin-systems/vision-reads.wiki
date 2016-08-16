@@ -3,6 +3,10 @@
   - in a sense, the content is already machine readable (but human readable/functional first)
   - would not be difficult to make a proper categorisation/exploration through this format
 
+## Resolutions
+
+See: [[bug resolution]]
+
 ## Log
 
 1. lmmx/shots
