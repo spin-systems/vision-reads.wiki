@@ -26,5 +26,5 @@ See: [[bug resolution]]
 2016/Aug
   - [`tee-def-1.png`](https://raw.githubusercontent.com/lmmx/shots/02cf20880144de3918c23db573bc9ae8ed63a696/2016/Aug/tee-def-1.png)
 <sup>[`‒›`](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/tee-def-1.png)</sup>
-  - [`odd-shapecatcher-bug-2.png`](https://raw.githubusercontent.com/lmmx/shots/02cf20880144de3918c23db573bc9ae8ed63a696/2016/Aug/tee-def-2.png)
+  - [`tee-def-2.png`](https://raw.githubusercontent.com/lmmx/shots/02cf20880144de3918c23db573bc9ae8ed63a696/2016/Aug/tee-def-2.png)
 <sup>[`‒›`](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/tee-def-2.png)</sup>
