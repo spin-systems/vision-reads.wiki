@@ -14,5 +14,5 @@
 <sup>[`‒›`](https://raw.githubusercontent.com/lmmx/shots/master/2016/Aug/odd-shapecatcher-bug-2.png)</sup>
   - [Solved](https://twitter.com/FakeUnicode/status/765548114975404033)  
   
-    > This is a bug in the FreeMono/Sans/Serif family of fonts. http://www.fileformat.info/info/unicode/char/2E2C/fontsupport.htm … not specific to @Shapecatcher.
+    > This is a bug in the FreeMono/Sans/Serif family of fonts. http://www.fileformat.info/info/unicode/char/2E2C/fontsupport.htm not specific to @Shapecatcher.
 2. [ ] ...
