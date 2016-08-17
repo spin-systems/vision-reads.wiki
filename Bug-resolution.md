@@ -1,5 +1,6 @@
 - See: [[Bug log]]
-- Note: ordered lists [appear consecutive](https://daringfireball.net/projects/markdown/syntax#list). While the list will be kept [monotonic](https://en.wikipedia.org/wiki/Monotonic_function), see source for accurate numberings.
+- Note: ordered lists [appear consecutive](https://daringfireball.net/projects/markdown/syntax#list). While the list will be kept [monotonic](https://en.wikipedia.org/wiki/Monotonic_function)
+  - see source markdown for accurate numberings
 
 ## Resolved
 
@@ -15,4 +16,5 @@
   - [Solved](https://twitter.com/FakeUnicode/status/765548114975404033)  
   
     > This is a bug in the FreeMono/Sans/Serif family of fonts. http://www.fileformat.info/info/unicode/char/2E2C/fontsupport.htm not specific to @Shapecatcher.
-2. [ ] ...
+
+2. [ ]
