@@ -16,5 +16,4 @@
   - [Solved](https://twitter.com/FakeUnicode/status/765548114975404033)  
   
     > This is a bug in the FreeMono/Sans/Serif family of fonts. http://www.fileformat.info/info/unicode/char/2E2C/fontsupport.htm not specific to @Shapecatcher.
-
 2. [ ]
