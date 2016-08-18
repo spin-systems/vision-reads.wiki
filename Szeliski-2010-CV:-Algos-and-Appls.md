@@ -1,0 +1,2 @@
+- __Richard Szeliski__, Computer Vision: Algorithms and Applications (_Springer_, 2010-11)
+- [Recommended](http://www.swarthmore.edu/NatSci/mzucker1/e27_s2016/) by Matt Zucker
